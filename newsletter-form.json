@@ -1,0 +1,133 @@
+{
+    "version": "0.4",
+    "title": "Newsletter Form",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-contact",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "49f79f8d",
+            "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "content_width": "full"
+            },
+            "elements": [
+                {
+                    "id": "266767c",
+                    "settings": {
+                        "show_label": "",
+                        "label_text": "Email",
+                        "name_input": "rform-email",
+                        "placeholder_input": "Email",
+                        "warning_message": "This field is required",
+                        "input_padding": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                        },
+                        "input_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "input_typography_typography": "custom",
+                        "input_typography_font_family": "Open Sans",
+                        "input_typography_font_size": {
+                            "unit": "rem",
+                            "size": 0.9,
+                            "sizes": []
+                        },
+                        "input_typography_font_size_tablet": {
+                            "unit": "rem",
+                            "size": 0.9,
+                            "sizes": []
+                        },
+                        "input_typography_font_size_mobile": {
+                            "unit": "rem",
+                            "size": 0.8,
+                            "sizes": []
+                        },
+                        "input_typography_font_weight": "400",
+                        "input_border_radius": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "input_color_normal": "#2A3D45",
+                        "input_background_normal_background": "classic",
+                        "input_background_normal_color": "#02010100",
+                        "input_border_normal_border": "solid",
+                        "input_border_normal_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "input_border_normal_color": "#F4A261",
+                        "input_color_hover": "#2A3D45",
+                        "input_color_focus": "#2A3D45",
+                        "input_color_warning": "#FF0000",
+                        "input_background_warning_background": "classic",
+                        "_element_width": "inherit",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 48,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "input_typography_typography": "globals\/typography?id=30dbf86",
+                            "input_color_normal": "globals\/colors?id=primary",
+                            "input_background_normal_color": "globals\/colors?id=7c55534",
+                            "input_color_hover": "globals\/colors?id=primary",
+                            "input_color_focus": "globals\/colors?id=primary",
+                            "input_color_warning": "globals\/colors?id=4617283",
+                            "input_border_normal_color": "globals\/colors?id=primary",
+                            "placeholder_color": "globals\/colors?id=7a9a828",
+                            "placeholder_typography_typography": "globals\/typography?id=30dbf86",
+                            "warning_color": "globals\/colors?id=4617283",
+                            "warning_typography_typography": "globals\/typography?id=30dbf86"
+                        },
+                        "_element_width_mobile": "inherit"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "email",
+                    "elType": "widget"
+                },
+                {
+                    "id": "41563e10",
+                    "settings": {
+                        "button_text": "SUBSCRIBE NOW",
+                        "btn_fullwidth": "yes",
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "btn_color_hover": ""
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "rform_button_submit",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
